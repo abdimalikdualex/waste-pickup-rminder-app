@@ -1,0 +1,23 @@
+name: waste_pickup_reminder
+description: Full Waste Pickup Reminder scaffold.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.2
+  intl: ^0.18.0
+  sqflite: ^2.2.8
+  path_provider: ^2.0.15
+  flutter_local_notifications: ^13.0.0
+  timezone: ^0.9.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/placeholder.png
